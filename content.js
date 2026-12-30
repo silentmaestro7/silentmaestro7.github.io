@@ -8,7 +8,8 @@ const SITE = {
   links: [
     { label: "YouTube",   icon: "youtube",   url: "https://www.youtube.com/@silentMaestro7" },
     { label: "Instagram", icon: "instagram", url: "https://www.instagram.com/silentmaestro7/" },
-    { label: "TikTok",    icon: "tiktok",    url: "https://www.tiktok.com/@silentmaestro77" }
+    { label: "TikTok",    icon: "tiktok",    url: "https://www.tiktok.com/@silentmaestro77" },
+    { label: "X",         icon: "x",         url: "https://x.com/silentmaestro7" }
   ],
 
   // The short section about your channel on the home page
