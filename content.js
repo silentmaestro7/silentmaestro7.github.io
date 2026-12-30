@@ -3,12 +3,19 @@ const SITE = {
   name: "silentMaestro",
   intro: "I'm a software engineer from Australia, living in New York, and I've been hooked on card games for about twenty years. Right now that means Riftbound: decks, combos and sleeper cards, tested at locals and on the sim.",
 
-  // The big buttons, in order
+  // Social links. They show on the home page and as icons at the bottom of every page.
+  // `icon` can be youtube, instagram, tiktok or x.
   links: [
-    { label: "YouTube",   note: "Deck guides and openings", url: "https://www.youtube.com/@silentMaestro7" },
-    { label: "Instagram", note: "@silentmaestro7",  url: "https://www.instagram.com/silentmaestro7/" },
-    { label: "TikTok",    note: "@silentmaestro77", url: "https://www.tiktok.com/@silentmaestro77" }
+    { label: "YouTube",   icon: "youtube",   url: "https://www.youtube.com/@silentMaestro7" },
+    { label: "Instagram", icon: "instagram", url: "https://www.instagram.com/silentmaestro7/" },
+    { label: "TikTok",    icon: "tiktok",    url: "https://www.tiktok.com/@silentmaestro77" }
   ],
+
+  // The short section about your channel on the home page
+  channel: {
+    title: "Mostly on YouTube",
+    text: "YouTube is my main home. I post longer deck guides, meta talk and openings there, along with Shorts. I'm still learning how to make good videos, and I love talking with the community, so leave a comment, tell me what to cover next, or reach out wherever suits you."
+  },
 
   // The Decks page is grouped by set, then by what changed the meta (bans, big events).
   // Newest first. Give each stage a short id, then use it as `stage` on a deck or video.
@@ -248,5 +255,6 @@ Sideboard:
     }
   },
 
+  // Riot asks fan projects to show this. It appears once, at the bottom of the About page.
   notice: "silentMaestro was created under Riot Games' \"Legal Jibber Jabber\" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project."
 };
