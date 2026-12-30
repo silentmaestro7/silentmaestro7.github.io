@@ -1,7 +1,7 @@
 // Everything on the site is edited here. Save this file and the page updates.
 const SITE = {
   name: "silentMaestro",
-  intro: "Aussie Riftbound player living in New York. Decks, combos and sleeper cards, tested at locals and on the sim.",
+  intro: "I'm a software engineer from Australia, living in New York, and I've been hooked on card games for about twenty years. Right now that means Riftbound: decks, combos and sleeper cards, tested at locals and on the sim.",
 
   // The big buttons, in order
   links: [
@@ -214,19 +214,19 @@ Sideboard:
   about: {
     intro: "I'm a software engineer from Australia, living in New York, and I've been hooked on card games for about twenty years.",
     story: [
-      { title: "Magic: The Gathering", text: [
+      { title: "Magic: The Gathering", when: "Since 2005", headline: "Called Eye of Ugin early", short: "Started with Ravnica: City of Guilds. My best wins came from the market, not the table.", text: [
         "I started in 2005 with Ravnica: City of Guilds, the set that introduced the shock lands. Magic was always more for fun than for trophies, and my best wins came from the market, not the table.",
         "My favourite was Eye of Ugin. I bought a copious amount of them before Battle for Zendikar brought the Eldrazi back, then watched the price skyrocket. Reading a card's future turned out to be as satisfying as playing it."
       ] },
-      { title: "Hearthstone", text: [
+      { title: "Hearthstone", when: "The first three seasons", headline: "Freeze Mage to the top", short: "Then Tempo Mage, and an instant concede to every Control Warrior. Too much armor.", text: [
         "I was a top player through the first three seasons, and I got there by spamming Freeze Mage. Stall, freeze the board, stay alive one more turn, then burn them out.",
         "When Goblins vs Gnomes landed I switched to Tempo Mage. It was a blast into almost everything except Control Warrior. There was simply too much armor to get through, so I'd see Garrosh and concede on the spot. Life's too short."
       ] },
-      { title: "One Piece", text: [
+      { title: "One Piece", when: "OP03", headline: "Top 16 on my third time playing", short: "A fully blinged out Katakuri, at a regional full of Whitebeard and Zoro.", text: [
         "I came for the anime and I stayed for Katakuri. I loved him as a character, so I fully blinged out the deck in alternate arts after playing the game exactly twice. My third time playing was a regional. I finished top 16.",
         "That was OP03, when Whitebeard and Zoro aggro were everywhere and completely oppressive. Every game was a resource puzzle: which hits to take on life, which cards to give up defending, and how to still have enough left to turn the corner. I got good at that puzzle, and it carried me to more top cuts, plenty of top 64 prizing and a few championship cards."
       ] },
-      { title: "Riftbound", text: [
+      { title: "Riftbound", when: "Since Origins", headline: "There from day one", short: "Kha'Zix main. Locals, the sim, and any big event I can travel to.", text: [
         "I'm an ex-League player, so I was there on day one at the Origins Pre-Rift, and I haven't stopped since. These days I travel to the big events, test at my locals and on the sim, and share what I learn."
       ] }
     ],
