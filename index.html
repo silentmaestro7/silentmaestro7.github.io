@@ -132,7 +132,7 @@ const src=p=>IMG[p]||p;
 const card=(n,eager)=>`<button class="card" type="button" data-n="${h(n)}" aria-label="Enlarge ${h(n)}"><img src="${src("images/"+slug(n)+".webp")}" alt="${h(n)}"${eager?"":' loading="lazy"'}></button>`;
 const count=g=>g.cards.reduce((a,c)=>a+c[0],0);
 function deckBody(d,i){return `<div class="wrap body">
- <div>${d.post?`<div class="post">${d.post.map(x=>`<section><h2>${h(x.title)}</h2>${[].concat(x.text).map(t=>`<p>${h(t)}</p>`).join("")}</section>`).join("")}</div>`:`<p class="sum">${h(d.summary||"")}</p>`}<div class="acts">${d.video?`<a class="btn main" href="${h(d.video)}">Watch the deck guide</a>`:""}${d.copy?`<button class="btn ${d.video?"":"main"}" type="button" data-copy="${i}">Copy decklist</button>`:""}</div></div>
+ <div>${d.post?`<div class="post">${d.post.map(x=>`<section><h2>${h(x.title)}</h2>${[].concat(x.text).map(t=>`<p>${h(t)}</p>`).join("")}</section>`).join("")}</div>`:`<p class="sum">${h(d.summary||"")}</p>`}</div>
  ${d.hand?`<section><h2>${h(d.handTitle||"The perfect hand")}</h2><ol class="hand">${d.hand.map(t=>`<li class="turn"><div class="fan ${t.cards.length>1?"two":""}">${t.cards.slice(0,2).map(c=>card(c)).join("")}</div><b>${h(t.turn)}</b><p>${h(t.note)}</p></li>`).join("")}</ol></section>`:""}
  <section><h2>The full list</h2><div class="groups" style="margin-top:22px">${d.groups.map(g=>`<div class="g ${g.wide?"wide":""}"><h3>${h(g.title)}, ${count(g)}</h3><ul class="cards">${g.cards.map(([q,n])=>`<li>${card(n)}${q>1?`<span class="n" aria-label="${q} copies">×${q}</span>`:""}</li>`).join("")}</ul></div>`).join("")}</div>${d.runes?`<p style="margin-top:26px"><strong>Runes:</strong> ${h(d.runes)}</p>`:""}</section>
  ${d.notes?`<section class="notes">${d.notes.map(n=>`<div><h3>${h(n.title)}</h3><p>${h(n.text)}</p></div>`).join("")}</section>`:""}
@@ -140,6 +140,7 @@ function deckBody(d,i){return `<div class="wrap body">
 const S=SITE,app=document.getElementById("app"),id=d=>slug(d.name);
 const banner=(d,tag,extra="")=>`<div class="lead">${d.art?`<img src="${src(d.art)}" alt="">`:""}<div class="wrap">${stageOf(d)?`<p class="tagline">${h(stageOf(d))}</p>`:""}<${tag} class="big">${h(d.name)}</${tag}>${d.result?`<p class="result">${h(d.result)}</p>`:""}${extra}</div></div>`;
 const eventItem=e=>`<li class="ev"><h2>${h(e.name)}</h2><p class="m">${h(e.when)}, ${h(e.where)}</p><p>${h(e.text)}</p>${e.link?`<a href="${h(e.link)}">${h(e.linkText)}</a>`:""}</li>`;
+const deckActs=(d,i)=>`<div class="acts" style="padding-bottom:20px">${d.video?`<a class="btn main" href="${h(d.video)}">Watch the deck guide</a>`:""}${d.copy?`<button class="btn ${d.video?"":"main"}" type="button" data-copy="${i}">Copy decklist</button>`:""}</div>`;
 const stageOf=d=>{for(const x of S.sets)for(const g of x.stages)if(g.id===d.stage)return `${x.name}: ${g.name}`;return ""};
 const deckRow=d=>`<li><a class="deckrow" href="#/decks/${id(d)}"><img src="${src(d.art)}" alt=""><span><b>${h(d.name)}</b><i>${h(d.result||"")}</i>${h(d.summary||"")}</span></a></li>`;
 const videoRow=v=>`<li><a href="${h(v.url)}">${h(v.title)}<span>${h(v.length||"")}</span></a></li>`;
@@ -161,7 +162,7 @@ const pages={
 function show(first){
  const [p,sub]=location.hash.replace(/^#\/?/,"").split("/"); let out;
  const i=S.decks.findIndex(d=>id(d)===sub);
- if(p==="decks"&&i>=0){const d=S.decks[i];out=[d.name,`<article class="mat">${banner(d,"h1")}${deckBody(d,i)}</article>`]}
+ if(p==="decks"&&i>=0){const d=S.decks[i];out=[d.name,`<article class="mat">${banner(d,"h1",deckActs(d,i))}${deckBody(d,i)}</article>`]}
  else out=(pages[p]||pages[""])();
  const cur=pages[p]?p:"";
  document.title=cur||sub?`${out[0]} | ${S.name}`:`${S.name} | Riftbound decks`;

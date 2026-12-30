@@ -14,7 +14,7 @@ const SITE = {
   // Newest first. Give each stage a short id, then use it as `stage` on a deck or video.
   sets: [
     { name: "Radiance", released: "23 October 2026", stages: [
-      { id: "rad-vegas", name: "After RC Vegas", from: "From 13 December 2026", note: "The big creature meta. Nasus was the most played legend in Vegas, and Kennen won the event." },
+      { id: "rad-convergence", name: "Post Convergence Fest", from: "From 13 December 2026", note: "The big creature meta. Nasus was the most played legend at the North American Regional Championship, and Kennen won it." },
       { id: "rad-bans", name: "After the November bans", from: "From 23 November 2026", note: "Eight cards and two battlefields left the format, including Riven, Broken Blade and Zhonya's Hourglass." },
       { id: "rad-release", name: "Release", from: "From 23 October 2026", note: "First builds with the new cards, before the bans." }
     ] },
@@ -30,14 +30,14 @@ const SITE = {
   decks: [
     {
       name: "Volibear Dragons",
-      stage: "rad-vegas",
+      stage: "rad-convergence",
       art: "images/volibear-art.webp",
       result: "Undefeated at locals, 29 December 2026",
       summary: "The plan is simple: play Elder Dragon, fast.",
       // The write-up. Each entry is a heading and one or more paragraphs.
       post: [
         { title: "Why this deck", text: [
-          "The meta has shifted towards big chungus creatures. Nasus was the most played legend at the Vegas Regional Championship, with 51 decks and 13.7% of the field, and LeBlanc lists stacked with seven, eight and nine drops have been picking up results too.",
+          "The meta has shifted towards big chungus creatures. Nasus was the most played legend at Convergence Fest's Regional Championship, with 51 decks and 13.7% of the field, and LeBlanc lists stacked with seven, eight and nine drops have been picking up results too.",
           "Volibear loves that fight. Your legend ramps you into your own giants, and Elder Dragon doesn't care how big theirs are, because any damage you deal kills.",
           "It's working for me. I went undefeated with it at my locals: two Irelia, one Draven, and one game dropped all night, to an Irelia who had the nuts. It has been doing the same thing to Irelia on the sim."
         ] },
@@ -107,7 +107,7 @@ Sideboard:
     },
     {
       name: "LeBlanc Deathknells",
-      stage: "rad-vegas",
+      stage: "rad-convergence",
       art: "images/leblanc-art.webp",
       result: "Big creatures that pay you for dying",
       summary: "The other side of the big creature meta. Cheat giants into play, copy them, then cash them in.",
@@ -189,7 +189,7 @@ Sideboard:
     { title: "Radiance Kha'Zix first decklist review", length: "6 min", url: "https://www.youtube.com/watch?v=gE30y-2iNTg", stage: "rad-release" },
     { title: "Radiance Riven post-ban decklist reviews", length: "12 min", url: "https://www.youtube.com/watch?v=f5DFPPoyVvs", stage: "rad-bans" },
     { title: "How to build Kha'Zix for Nexus Nights and Skirmishes (Vendetta)", length: "13 min", url: "https://www.youtube.com/watch?v=P9CVKdP02A8", stage: "ven" },
-    { title: "Post Convergence Fest meta breakdown", length: "11 min", url: "https://www.youtube.com/watch?v=MBEk0LmIdQA", stage: "rad-vegas" },
+    { title: "Post Convergence Fest meta breakdown", length: "11 min", url: "https://www.youtube.com/watch?v=MBEk0LmIdQA", stage: "rad-convergence" },
     { title: "Opening Gift of the Rift", length: "14 min", url: "https://www.youtube.com/watch?v=MSSNXr3Ce7Q" }
   ],
 
@@ -203,9 +203,9 @@ Sideboard:
       link: "", linkText: ""   // add a sign-up link and button text when it's ready
     },
     {
-      name: "Regional Championship, Las Vegas",
+      name: "Convergence Fest",
       when: "11 to 13 December 2026",
-      where: "Convergence Fest, Las Vegas Convention Center",
+      where: "Las Vegas Convention Center",
       text: "I made the trip out for the North American Regional Championship weekend. The video is on its way.",
       link: "https://www.youtube.com/watch?v=MBEk0LmIdQA", linkText: "Watch my meta breakdown from after the event"
     }
